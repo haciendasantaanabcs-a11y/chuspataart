@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El arte de la Chuspata - Galería</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; background-color: #0f0f0f; color: #e5e5e5; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .bg-overlay { background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(15,15,15,1)); }
+    </style>
+</head>
+<body class="selection:bg-amber-500/30">
+
+    <header class="relative w-full h-[60vh] md:h-[80vh] flex flex-col justify-end p-6 md:p-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://i.postimg.cc/G2PmdyPz/Chuspata-Jacinta-4.jpg" alt="Chuspata" class="w-full h-full object-cover opacity-70">
+            <div class="absolute inset-0 bg-overlay"></div>
+        </div>
+
+        <div class="relative z-10 max-w-2xl">
+            <span id="subtitle" class="text-amber-500 uppercase tracking-[0.2em] text-xs md:text-sm mb-4 block font-semibold">Legado y Tradición Purépecha</span>
+            <h1 id="title" class="text-4xl md:text-6xl font-bold mb-6 text-white leading-tight">El arte de la Chuspata</h1>
+        </div>
+
+        <div class="absolute top-6 right-6 z-20">
+            <button id="langToggle" class="px-6 py-2 border border-stone-600 hover:border-amber-500 hover:text-amber-500 transition-all duration-300 text-xs tracking-widest uppercase">
+                English
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-24">
+        
+        <section class="grid md:grid-cols-2 gap-10 md:gap-20 items-center mb-16 md:mb-32">
+            <div>
+                <h2 id="section1-title" class="text-3xl md:text-4xl mb-6 text-stone-200">Sabiduría Ancestral</h2>
+                <p id="section1-text" class="text-base md:text-lg text-stone-400 leading-relaxed italic text-justify">
+                    "La Chuspata no es solo fibra, es la memoria viva de nuestras manos, tejiendo la historia de un pueblo que encuentra en la naturaleza el origen de su creación."
+                </p>
+            </div>
+            <div class="h-72 md:h-96 rounded-lg overflow-hidden border border-stone-700 shadow-2xl">
+                <img src="https://i.postimg.cc/BQrkcVfL/images-(30).jpg" alt="Narrativa Visual" class="w-full h-full object-cover">
+            </div>
+        </section>
+
+        <section class="text-center max-w-4xl mx-auto mb-16 md:mb-32">
+            <h3 id="pilars-title" class="text-2xl md:text-3xl mb-8 md:mb-12 text-stone-200">Raíces e importancia del oficio</h3>
+            <p id="importance-text" class="text-stone-400 leading-relaxed text-base md:text-lg text-justify px-2">
+                La artesanía de chuspata es una tradición histórica del pueblo purépecha, esencial para crear objetos cotidianos como petates y canastas. Más que un oficio, es una forma de supervivencia cultural que se ha adaptado al paso del tiempo. Esta práctica es además ecológica: al recolectar la planta de forma responsable, se protege el ecosistema del lago de Pátzcuaro, ya que la chuspata ayuda a purificar el agua. Fomentar su consumo incentiva a las familias a cuidar el lago y conservar los humedales frente a otras actividades menos sostenibles.
+            </p>
+        </section>
+
+        <section class="text-center max-w-4xl mx-auto mb-16 md:mb-32">
+            <h3 id="patrimonio-title" class="text-2xl md:text-3xl mb-6 text-stone-200">Un patrimonio vivo</h3>
+            <p id="patrimonio-text" class="text-stone-400 leading-relaxed text-base md:text-lg text-justify px-2">
+                La supervivencia de esta tradición depende de que los mayores enseñen a los jóvenes en comunidades como Ihuatzio, Tzintzuntzan y Santa Fe de la Laguna. Crear una pieza puede tardar hasta tres meses, un proceso paciente que demuestra respeto por la naturaleza y ofrece una alternativa sostenible al consumismo actual. Hoy, estos objetos son valorados por su estética natural. Al elegir artesanías de chuspata, apoyas un trabajo que honra las raíces purépechas, respeta los ciclos del medio ambiente y conecta la historia con el diseño actual.
+            </p>
+        </section>
+
+        <section class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8 md:gap-12 items-center bg-stone-900/50 p-6 md:p-10 rounded-2xl border border-stone-800 mb-16 md:mb-32">
+            <div class="h-64 md:h-full flex items-center justify-center">
+                <img src="https://i.postimg.cc/52fGRFj5/Gemini-Generated-Image-700ruv700ruv700r-1-removebg-preview.png" alt="Chuspata Detalle" class="max-h-full w-auto object-contain">
+            </div>
+            <div>
+                <h3 id="tech-title" class="text-2xl md:text-3xl mb-6 md:mb-8 text-amber-500 font-bold">Ficha técnica</h3>
+                <div class="space-y-4 md:space-y-6">
+                    <div class="border-b border-stone-700 pb-4">
+                        <div class="flex justify-between mb-2">
+                            <span id="tech-orig" class="text-stone-400 text-sm md:text-base">Origen</span>
+                            <span class="text-stone-200 text-sm md:text-base">Michoacán, México</span>
+                        </div>
+                        <p id="tech-orig-desc" class="text-xs md:text-sm text-stone-500 italic text-justify">Principales comunidades artesanales: Ihuatzio, Puácuaro, Ichupio, San Jerónimo Purenchécuaro, Tzintzuntzan y Santa Fe de la Laguna.</p>
+                    </div>
+                    <div class="flex justify-between border-b border-stone-700 pb-4">
+                        <span id="tech-mat" class="text-stone-400 text-sm md:text-base">Material</span>
+                        <span class="text-stone-200 text-sm md:text-base">Fibra de Chuspata</span>
+                    </div>
+                    <div class="flex justify-between border-b border-stone-700 pb-4">
+                        <span id="tech-time" class="text-stone-400 text-sm md:text-base">Tiempo de elaboración</span>
+                        <span class="text-stone-200 text-sm md:text-base">Hasta 3 meses</span>
+                    </div>
+                    <div class="flex justify-between border-b border-stone-700 pb-4">
+                        <span id="tech-imp" class="text-stone-400 text-sm md:text-base">Impacto ambiental</span>
+                        <span class="text-stone-200 text-sm md:text-base">Sostenible / Purificador de agua</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="text-center mt-12 mb-12">
+            <h3 id="deco-title" class="text-2xl md:text-4xl text-stone-200 mb-6 md:mb-8 px-2">Decora con alma: Arte en chuspata para tus muros</h3>
+            <div id="deco-text" class="max-w-3xl mx-auto text-stone-400 text-base md:text-lg leading-relaxed text-justify space-y-6 px-2">
+                <p>Incorporar piezas de chuspata en tu hogar es mucho más que estética; es traer una historia viva a tus espacios. Estos tapetes decorativos, tejidos artesanalmente, transforman cualquier pared en un punto focal lleno de calidez y autenticidad.</p>
+                <p class="font-bold text-stone-200">¿Por qué incluirlos en tu decoración?</p>
+                <ul class="list-disc list-inside space-y-4 text-left">
+                    <li><span class="text-amber-500">Estética natural:</span> Su textura orgánica y sus tonos terrosos aportan un toque acogedor, minimalista y sofisticado.</li>
+                    <li><span class="text-amber-500">Pieza única:</span> Al ser artesanales, cada tapete posee variaciones sutiles que garantizan que tu espacio sea irrepetible.</li>
+                    <li><span class="text-amber-500">Sostenibilidad:</span> Decorar con chuspata es una elección consciente. Apoyas materiales 100% biodegradables y una cadena productiva que protege la salud de los lagos.</li>
+                    <li><span class="text-amber-500">Conexión cultural:</span> Cada tejido cuenta el legado purépecha, fusionando la tradición prehispánica con el diseño contemporáneo, logrando un equilibrio perfecto entre lo antiguo y lo moderno.</li>
+                </ul>
+            </div>
+            <div class="mt-10 md:mt-12 flex justify-center px-4">
+                <img src="https://i.postimg.cc/qM8n7102/Gemini-Generated-Image-sarsepsarsepsars.png" alt="Decoración Chuspata" class="max-w-[280px] md:max-w-xs w-full h-auto rounded-3xl border border-stone-800 shadow-2xl">
+            </div>
+        </section>
+
+        <section class="text-center mt-16 md:mt-24 mb-12 p-8 md:p-12 bg-stone-900/30 backdrop-blur-md rounded-3xl border border-stone-700/50 shadow-2xl relative overflow-hidden">
+            <div class="absolute -top-20 -left-20 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl"></div>
+            <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-stone-700/20 rounded-full blur-3xl"></div>
+            
+            <h3 id="visit-title" class="text-xl md:text-3xl text-stone-200 mb-8 md:mb-10 relative z-10 font-semibold tracking-wide">Visítanos y llévate una pieza única.</h3>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4 md:gap-6 relative z-10">
+                <a href="https://www.instagram.com/haciendasantaana.bcs/" target="_blank" rel="noopener noreferrer" class="group px-6 py-3 bg-stone-950 border border-stone-700 hover:border-amber-500 text-stone-300 hover:text-amber-500 transition-all duration-300 rounded-xl flex items-center justify-center gap-3 shadow-lg hover:shadow-amber-500/10 backdrop-blur-sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.073 4.948.2 4.358 2.622 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.073-4.948-.197-4.354-2.619-6.78-6.979-6.98-1.281-.059-1.689-.072-4.948-.072zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    <span id="btn-insta">Instagram</span>
+                </a>
+                <a href="https://www.google.com/maps?cid=11244485027147664376" target="_blank" rel="noopener noreferrer" class="group px-6 py-3 bg-stone-950 border border-stone-700 hover:border-amber-500 text-stone-300 hover:text-amber-500 transition-all duration-300 rounded-xl flex items-center justify-center gap-3 shadow-lg hover:shadow-amber-500/10 backdrop-blur-sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    <span id="btn-loc">Ubicación</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        const translations = {
+            es: {
+                langBtn: "English",
+                title: "El arte de la Chuspata",
+                subtitle: "Legado y Tradición Purépecha",
+                section1Title: "Sabiduría Ancestral",
+                section1Text: '"La Chuspata no es solo fibra, es la memoria viva de nuestras manos, tejiendo la historia de un pueblo que encuentra en la naturaleza el origen de su creación."',
+                pilarsTitle: "Raíces e importancia del oficio",
+                importanceText: "La artesanía de chuspata es una tradición histórica del pueblo purépecha, esencial para crear objetos cotidianos como petates y canastas. Más que un oficio, es una forma de supervivencia cultural que se ha adaptado al paso del tiempo. Esta práctica es además ecológica: al recolectar la planta de forma responsable, se protege el ecosistema del lago de Pátzcuaro, ya que la chuspata ayuda a purificar el agua. Fomentar su consumo incentiva a las familias a cuidar el lago y conservar los humedales frente a otras actividades menos sostenibles.",
+                patrimonioTitle: "Un patrimonio vivo",
+                patrimonioText: "La supervivencia de esta tradición depende de que los mayores enseñen a los jóvenes en comunidades como Ihuatzio, Tzintzuntzan y Santa Fe de la Laguna. Crear una pieza puede tardar hasta tres meses, un proceso paciente que demuestra respeto por la naturaleza y ofrece una alternativa sostenible al consumismo actual. Hoy, estos objetos son valorados por su estética natural. Al elegir artesanías de chuspata, apoyas un trabajo que honra las raíces purépechas, respeta los ciclos del medio ambiente y conecta la historia con el diseño actual.",
+                techTitle: "Ficha técnica",
+                techOrig: "Origen",
+                techOrigDesc: "Principales comunidades artesanales: Ihuatzio, Puácuaro, Ichupio, San Jerónimo Purenchécuaro, Tzintzuntzan y Santa Fe de la Laguna.",
+                techMat: "Material",
+                techTime: "Tiempo de elaboración",
+                techImp: "Impacto ambiental",
+                decoTitle: "Decora con alma: Arte en chuspata para tus muros",
+                decoText: `
+                    <p>Incorporar piezas de chuspata en tu hogar es mucho más que estética; es traer una historia viva a tus espacios. Estos tapetes decorativos, tejidos artesanalmente, transforman cualquier pared en un punto focal lleno de calidez y autenticidad.</p>
+                    <p class="font-bold text-stone-200">¿Por qué incluirlos en tu decoración?</p>
+                    <ul class="list-disc list-inside space-y-4 text-left">
+                        <li><span class="text-amber-500">Estética natural:</span> Su textura orgánica y sus tonos terrosos aportan un toque acogedor, minimalista y sofisticado.</li>
+                        <li><span class="text-amber-500">Pieza única:</span> Al ser artesanales, cada tapete posee variaciones sutiles que garantizan que tu espacio sea irrepetible.</li>
+                        <li><span class="text-amber-500">Sostenibilidad:</span> Decorar con chuspata es una elección consciente. Apoyas materiales 100% biodegradables y una cadena productiva que protege la salud de los lagos.</li>
+                        <li><span class="text-amber-500">Conexión cultural:</span> Cada tejido cuenta el legado purépecha, fusionando la tradición prehispánica con el diseño contemporáneo, logrando un equilibrio perfecto entre lo antiguo y lo moderno.</li>
+                    </ul>
+                `,
+                visitTitle: "Visítanos y llévate una pieza única.",
+                btnInsta: "Instagram",
+                btnLoc: "Ubicación"
+            },
+            en: {
+                langBtn: "Español",
+                title: "The Art of Chuspata",
+                subtitle: "Purépecha Legacy and Tradition",
+                section1Title: "Ancestral Wisdom",
+                section1Text: '"Chuspata is not just fiber, it is the living memory of our hands, weaving the history of a people who find in nature the origin of their creation."',
+                pilarsTitle: "Roots and importance of the craft",
+                importanceText: "Chuspata craftsmanship is a historical tradition of the Purépecha people, essential for creating everyday objects like mats and baskets. More than a trade, it is a form of cultural survival that has adapted over time. This practice is also ecological: by harvesting the plant responsibly, the Pátzcuaro Lake ecosystem is protected, as the chuspata helps purify the water. Encouraging its consumption incentivizes families to take care of the lake and preserve wetlands over less sustainable activities.",
+                patrimonioTitle: "A living heritage",
+                patrimonioText: "The survival of this tradition depends on elders teaching the youth in communities such as Ihuatzio, Tzintzuntzan, and Santa Fe de la Laguna. Creating a piece can take up to three months, a patient process that demonstrates respect for nature and offers a sustainable alternative to current consumerism. Today, these objects are valued for their natural aesthetics. By choosing chuspata handicrafts, you support work that honors Purépecha roots, respects the environment's cycles, and connects history with modern design.",
+                techTitle: "Technical Specifications",
+                techOrig: "Origin",
+                techOrigDesc: "Main artisan communities: Ihuatzio, Puácuaro, Ichupio, San Jerónimo Purenchécuaro, Tzintzuntzan, and Santa Fe de la Laguna.",
+                techMat: "Material",
+                techTime: "Production Time",
+                techImp: "Environmental Impact",
+                decoTitle: "Decorate with soul: Chuspata art for your walls",
+                decoText: `
+                    <p>Incorporating chuspata pieces into your home is much more than just aesthetics; it is bringing a living history into your spaces. These handcrafted decorative mats transform any wall into a focal point full of warmth and authenticity.</p>
+                    <p class="font-bold text-stone-200">Why include them in your decor?</p>
+                    <ul class="list-disc list-inside space-y-4 text-left">
+                        <li><span class="text-amber-500">Natural aesthetics:</span> Their organic texture and earthy tones add a cozy, minimalist, and sophisticated touch.</li>
+                        <li><span class="text-amber-500">Unique piece:</span> Being handcrafted, each mat has subtle variations that ensure your space is one-of-a-kind.</li>
+                        <li><span class="text-amber-500">Sustainability:</span> Decorating with chuspata is a conscious choice. You support 100% biodegradable materials and a supply chain that protects the health of the lakes.</li>
+                        <li><span class="text-amber-500">Cultural connection:</span> Each weaving tells the Purépecha legacy, fusing pre-Hispanic tradition with contemporary design, achieving a perfect balance between the ancient and the modern.</li>
+                    </ul>
+                `,
+                visitTitle: "Visit us and take home a unique piece.",
+                btnInsta: "Instagram",
+                btnLoc: "Location"
+            }
+        };
+
+        let currentLang = 'es';
+        const btn = document.getElementById('langToggle');
+
+        btn.addEventListener('click', () => {
+            currentLang = currentLang === 'es' ? 'en' : 'es';
+            
+            document.body.style.opacity = '0.7';
+            setTimeout(() => {
+                document.getElementById('langToggle').innerText = translations[currentLang].langBtn;
+                document.getElementById('title').innerText = translations[currentLang].title;
+                document.getElementById('subtitle').innerText = translations[currentLang].subtitle;
+                document.getElementById('section1-title').innerText = translations[currentLang].section1Title;
+                document.getElementById('section1-text').innerText = translations[currentLang].section1Text;
+                document.getElementById('pilars-title').innerText = translations[currentLang].pilarsTitle;
+                document.getElementById('importance-text').innerText = translations[currentLang].importanceText;
+                document.getElementById('patrimonio-title').innerText = translations[currentLang].patrimonioTitle;
+                document.getElementById('patrimonio-text').innerText = translations[currentLang].patrimonioText;
+                document.getElementById('tech-title').innerText = translations[currentLang].techTitle;
+                document.getElementById('tech-orig').innerText = translations[currentLang].techOrig;
+                document.getElementById('tech-orig-desc').innerText = translations[currentLang].techOrigDesc;
+                document.getElementById('tech-mat').innerText = translations[currentLang].techMat;
+                document.getElementById('tech-time').innerText = translations[currentLang].techTime;
+                document.getElementById('tech-imp').innerText = translations[currentLang].techImp;
+                document.getElementById('deco-title').innerText = translations[currentLang].decoTitle;
+                document.getElementById('deco-text').innerHTML = translations[currentLang].decoText;
+                document.getElementById('visit-title').innerText = translations[currentLang].visitTitle;
+                document.getElementById('btn-insta').innerText = translations[currentLang].btnInsta;
+                document.getElementById('btn-loc').innerText = translations[currentLang].btnLoc;
+                document.body.style.opacity = '1';
+            }, 200);
+        });
+    </script>
+</body>
+</html>
